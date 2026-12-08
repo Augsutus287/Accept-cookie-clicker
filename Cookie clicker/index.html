@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookie Clicker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap">
+
+</head>
+<body>
+    
+
+  <h1>Cookie Clicker</h1>
+
+  <nav class="background-menu">
+    <ul>
+      <li><a href="#">Mark</a></li>
+      <li><a href="#">Sam</a></li>
+    </ul>
+    </nav>
+
+  <div id="game">
+
+    <section id="stats">
+      <p>Poäng: <span id="score">0</span></p>
+      <p>Poäng per klick: <span id="points-per-click">1</span></p>
+      <p>Automatiska klickare: <span id="auto-clickers">0</span></p>
+    </section>
+
+    <button id="click-target">
+      <img src="bilder/cookie-consent.png" alt="Kaka">
+    </button>
+
+    <button id="upgrade-button" type="button">
+      Accept all  <span id="upgrade-cost">10</span> kakor (+1 per klick)
+    </button>
+    <button id="auto-clicker-button" type="button">
+      Cookie Bot  <span id="auto-clicker-cost">50</span> kakor (+1 per sekund)
+    </button>
+
+    <div id="message-area"></div>
+
+  </div>
+
+</body>
+</html>
